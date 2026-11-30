@@ -1,10 +1,10 @@
 {
   "android": {
-    "version": "0.6.11",
-    "url": "https://github.com/yukang21/ella-link-releases/releases/download/android-v0.6.11/EllaLink-Android.apk",
-    "sha256": "64f9b7492f6698dab9988c1f3eadfc2bf929f6b7fca23566c32b711f3d01d638",
-    "code": 27,
-    "notes": "「기록 보내기」 버튼: 안 될 때 누르면 자세한 기록이 개발자에게 전달됩니다. Wi-Fi 끊김·다시 붙음을 기록에 표시."
+    "version": "0.6.12",
+    "url": "https://github.com/yukang21/ella-link-releases/releases/download/android-v0.6.12/EllaLink-Android.apk",
+    "sha256": "41b472e92dca9680cfebd353d27aa1e4d45a89fc9077f31f2a69c15fedbe4769",
+    "code": 28,
+    "notes": "연결이 끝난 까닭을 기록에 남김 (다른 VPN 앱이 켜짐 / 버튼을 누름)"
   },
   "windows-x64": {
     "version": "1.0.1",
